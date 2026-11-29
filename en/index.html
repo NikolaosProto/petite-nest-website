@@ -76,9 +76,7 @@
   }
   </script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="../fonts/fonts.css" rel="stylesheet">
 
   <style>
     /* ─── Reset & base ─────────────────────────────────────── */
@@ -1527,7 +1525,7 @@
           </div>
           <label class="terms-check" id="termsLabel">
             <input type="checkbox" id="gTerms">
-            <span><span data-t="book.termsPre">I have read and accept the</span> <a href="terms/" target="_blank" rel="noopener" data-t="book.termsLink">Booking Terms</a></span>
+            <span><span data-t="book.termsPre">I have read and accept the</span> <a href="terms/" target="_blank" rel="noopener" data-t="book.termsLink">Booking Terms</a> <span data-t="book.privacyPre">and acknowledge the</span> <a href="privacy/" target="_blank" rel="noopener" data-t="book.privacyLink">Privacy Policy</a></span>
           </label>
         </div>
 
@@ -1621,6 +1619,7 @@
         <a href="#location"  data-t="nav.location">Location</a>
         <a href="#book"      data-t="nav.book">Book now</a>
         <a href="terms/" data-t="footer.terms">Booking Terms</a>
+        <a href="privacy/" data-t="footer.privacy">Privacy Policy</a>
       </div>
     </div>
   </div>
@@ -1817,6 +1816,8 @@ const TR = {
       payTransfer:  '🏦 Τραπεζικό έμβασμα',
       termsPre:     'Διάβασα και αποδέχομαι τους',
       termsLink:    'Όρους Κράτησης',
+      privacyPre:   'και έλαβα γνώση της',
+      privacyLink:  'Πολιτικής Απορρήτου',
       errTerms:     'Για να συνεχίσετε, αποδεχτείτε τους Όρους Κράτησης.',
       errNames:     'Συμπληρώστε όνομα και επώνυμο.',
       errEmail:     'Συμπληρώστε ένα έγκυρο email.',
@@ -1842,6 +1843,7 @@ const TR = {
       rights:  'Με επιφύλαξη παντός δικαιώματος.',
       powered: 'Απευθείας κρατήσεις · Ασφαλείς πληρωμές μέσω Stripe',
       terms:   'Όροι Κράτησης',
+      privacy: 'Πολιτική Απορρήτου',
     },
     months:    ['Ιανουάριος','Φεβρουάριος','Μάρτιος','Απρίλιος','Μάιος','Ιούνιος','Ιούλιος','Αύγουστος','Σεπτέμβριος','Οκτώβριος','Νοέμβριος','Δεκέμβριος'],
     monShort:  ['Ιαν','Φεβ','Μαρ','Απρ','Μαΐ','Ιουν','Ιουλ','Αυγ','Σεπ','Οκτ','Νοε','Δεκ'],
@@ -1967,6 +1969,8 @@ const TR = {
       payTransfer:  '🏦 Bank transfer',
       termsPre:     'I have read and accept the',
       termsLink:    'Booking Terms',
+      privacyPre:   'and acknowledge the',
+      privacyLink:  'Privacy Policy',
       errTerms:     'Please accept the Booking Terms to continue.',
       errNames:     'Please enter your first and last name.',
       errEmail:     'Please enter a valid email address.',
@@ -1992,6 +1996,7 @@ const TR = {
       rights:  'All rights reserved.',
       powered: 'Direct bookings · Secure payments by Stripe',
       terms:   'Booking Terms',
+      privacy: 'Privacy Policy',
     },
     months:    ['January','February','March','April','May','June','July','August','September','October','November','December'],
     monShort:  ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],
